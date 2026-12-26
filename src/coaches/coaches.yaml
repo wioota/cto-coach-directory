@@ -1230,13 +1230,13 @@
 - id: "coach-marian-kamenistak"
   name: "Marian Kamenistak"
   bio: |
-    CTO Coach & Engineering Leadership Mentor / Fractional CTO. Founder & Chief Coach of the Engineering Leaders Community (ELC), a 2,000+ member community across Central Europe with monthly meetups (120+ leaders each), 5 peer circles, and the annual Engineering Leaders Conference (500+ attendees, covered by Czech Television, speakers from Netflix and Stripe). 3,000+ mentoring sessions delivered to 300+ engineering leaders. Combines 1:1 mentoring with community-based, peer-cohort learning. Mentoring-first: direct steps for the specific call, not theory.
+    CTO coach and engineering leadership mentor, fractional CTO. Former VP of Engineering at Mews and Principal Software Architect at Databricks. 3,600+ 1:1 leadership sessions with 300+ engineering leaders since 2019, average session rating 9.79/10 since 2024. Mentoring first: direct steps for the specific call. A session rated under 9/10 is refunded or kept as credit. Founder of the Engineering Leaders Community (ELC): 4,000+ members in Central Europe, monthly meetups with 120+ leaders each, and a yearly conference.
   photo: "https://www.marian.coach/profile.jpg"
   contact:
-    email: ""
+    email: "marian@engineeringleaders.io"
     website: "https://www.marian.coach/"
     linkedin: "https://www.linkedin.com/in/mariankamenistak/"
-    calendly: "https://www.engineeringleaders.io/meet-marian"
+    calendly: "https://www.marian.coach/meet"
     other:
       - label: "Engineering Leaders Community"
         url: "https://www.engineeringleaders.io/"
@@ -1264,7 +1264,7 @@
     - name: "Engineering Leaders Community (ELC)"
       role: "Founder & Chief Coach"
       years: ""
-      description: "2,000+ member engineering-leadership community across Central Europe; monthly meetups, 5 peer circles, and an annual conference."
+      description: "4,000+ member engineering-leadership community across Central Europe; monthly meetups and an annual conference."
       industry: "Technology"
       size: ""
       stage: ""
@@ -1305,9 +1305,9 @@
     - "Global"
   pricing:
     currency: "EUR"
-    range: "430"
+    range: "395"
     unit: "per session"
-    notes: "Discounts on multi-session packages."
+    notes: "Public prices, without VAT: 395 EUR a session, 1,975 EUR for a quarter of 6 sessions, 790 EUR a month for two sessions. https://www.marian.coach/pricing/"
   availability:
     accepting_new_clients: true
     typical_response_time: ""
@@ -1356,6 +1356,6 @@
   submission_info:
     submitted_by: "Marian Kamenistak"
     submitted_at: ""
-    last_updated: ""
+    last_updated: "2026-12-26"
     status: "submitted"
     notes: ""
